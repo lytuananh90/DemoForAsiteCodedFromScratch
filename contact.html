@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Ly Tuan Anh Portfolio</title>
+  <meta name="description" content="Personal technology portfolio of Ly Tuan Anh from FPT University, focused on LLM agents." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to Main Content</a>
+<div class="site-wrapper">
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">
+        <span class="logo-title">Ly Tuan Anh</span>
+        <span class="logo-subtitle">FPT University Portfolio</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a class="" href="index.html">Home</a></li>
+        <li><a class="" href="about.html">About</a></li>
+        <li><a class="" href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</header>
+
+<main id="main-content" class="page-main">
+<section class="page-banner">
+  <div class="container">
+    <p class="section-label">Contact</p>
+    <h1>Get in touch</h1>
+    <p>If you are interested in technology, AI agents, or this project, feel free to contact me.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="container contact-grid">
+    <article class="contact-panel">
+      <h2>Contact Information</h2>
+      <p>This page includes form validation and accessible labels as one of the project enhancements.</p>
+      <ul class="feature-list">
+        <li>Name: Ly Tuan Anh</li>
+        <li>University: FPT University</li>
+        <li>Focus: LLM Agents, Intelligent Systems, and Web Development</li>
+      </ul>
+    </article>
+
+    <article class="contact-panel">
+      <h2>Contact Form</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option value="llm-agents">LLM Agents</option>
+            <option value="web-design">Web Design</option>
+            <option value="research">Research Interest</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" maxlength="250" required></textarea>
+          <div class="form-meta"><small id="charCount">0 / 250 characters</small></div>
+          <small class="error-message"></small>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p id="formSuccess" class="success-message" aria-live="polite"></p>
+      </form>
+    </article>
+  </div>
+</section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>&copy; 2026 Ly Tuan Anh – FPT University. Built from scratch with HTML, CSS, and JavaScript.</p>
+    <p><a href="contact.html">Contact Me</a></p>
+  </div>
+</footer>
+</div>
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
